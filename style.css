@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;700&family=Alata&display=swap');
+
+:root {
+  --font-display: 'Josefin Sans', sans-serif;
+  --font-body: 'Alata', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Josefin Sans', sans-serif;
+}
+
+body, p, nav, a {
+  font-family: 'Alata', sans-serif;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+header{
+    background-image: url("./images/desktop/image-hero.jpg");
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-inline: 8em;
+}
+
+header nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 3em;
+}
+
+header nav ul{
+    display: flex;
+    list-style-type: none;
+    gap: 30px;
+}
+
+.nav-links{
+    position: relative;
+    text-decoration: none;
+    color: white;
+    padding-bottom: 4px;
+}
+
+.nav-links::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%);
+    width: 0;
+    height: 2px;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.nav-links:hover::after{
+    width: 50%;
+    bottom: -4px;
+}
+
+header h1{
+    color: white;
+    max-width: 35vw;
+    padding-inline: 1em; 
+    padding-block: 0.5em;
+    margin-top: 2.5em;  
+    font-size: 60px;
+    border: 2px solid white;
+    line-height: 10vh;
+    font-weight: lighter;
+}
+
+.about{
+    display: flex;
+    align-items: center;
+    padding: 8em;
+    gap: 2em;
+}
+
+.about img {
+  width: 50%;
+  height: 69vh;
+}
+
+.about-text {
+  width: 50%;
+  margin-left: -9em;
+  margin-top: 10em;
+  background-color: white;
+  padding-left: 4em;
+  padding-top: 4em;
+}
+
+.about-text h2{
+    font-size: 50px;
+    font-weight: lighter;
+    padding-bottom: 10px;
+}
+
+.about-text p{
+    opacity: 0.4;
+    max-width: 36.6vw;
+}
+
+.creations {
+  padding-inline: 8em;
+  padding-bottom: 8em;
+}
+
+.creations-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.creations-header h2 {
+  font-size: 2rem;
+  font-weight: lighter;
+}
+
+.creations-header button {
+  padding: 0.6rem 1.4rem;
+  border: 1px solid #000;
+  background: transparent;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.creations-header button:hover{
+    background: black;
+    color: white;
+}
+
+.creations-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2em;
+}
+
+.card {
+  position: relative;
+  height: 350px;
+  display: flex;
+  align-items: flex-end;
+  padding: 1.5em;
+  color: #fff;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  background-size: cover;
+  background-position: center;
+}
+
+.card:hover{
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+.card h3{
+    max-width: 12vw;
+    font-size: 28px;
+    font-weight: lighter;
+}
+
+.bg-deep-earth {
+  background-image: url("./images/desktop/image-deep-earth.jpg");
+}
+
+.bg-night-arcade {
+  background-image: url("./images/desktop/image-night-arcade.jpg");
+}
+
+.bg-soccer-team {
+  background-image: url("./images/desktop/image-soccer-team.jpg");
+}
+
+.bg-the-grid {
+  background-image: url("./images/desktop/image-grid.jpg");
+}
+
+.bg-from-above {
+  background-image: url("./images/desktop/image-from-above.jpg");
+}
+
+.bg-pocket-borealis {
+  background-image: url("./images/desktop/image-pocket-borealis.jpg");
+}
+
+.bg-curiosity {
+  background-image: url("./images/desktop/image-curiosity.jpg");
+}
+
+.bg-fisheye {
+  background-image: url("./images/desktop/image-fisheye.jpg");
+}
+
+footer{
+    background-color: black;
+    color: white;
+    padding-inline: 8em;
+    padding-block: 2em;
+}
+
+.footer-left, .footer-right{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-right ul{
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding-top: 2em;
+}
+
+.footer-right a{
+    color: white;
+    text-decoration: none;
+}
+
+.footer-right p{
+    opacity: 0.4;
+}
+
+.footer-links{
+    position: relative;
+}
+
+.footer-links::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%);
+    width: 0;
+    height: 2px;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.footer-links:hover::after{
+    width: 50%;
+    bottom: -4px;
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.socials-links{
+    position: relative;
+}
+
+.socials-links::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%);
+    width: 0;
+    height: 2px;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.socials-links:hover::after{
+    width: 100%;
+    bottom: -4px;
+}
